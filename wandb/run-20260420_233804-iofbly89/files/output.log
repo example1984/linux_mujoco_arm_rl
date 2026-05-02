@@ -1,0 +1,20 @@
+✅ TensorBoard started at http://localhost:6006
+✅ W&B dashboard: https://wandb.ai/example_1984-ni/fetch-arm-rl/runs/iofbly89
+✅ SwanLab dashboard: https://swanlab.cn/@example_198/fetch-arm-rl
+🖥️  有头模式：将显示实时可视化窗口
+Environment: FetchPickAndPlace-v4
+Observation space: Dict('achieved_goal': Box(-inf, inf, (3,), float64), 'desired_goal': Box(-inf, inf, (3,), float64), 'observation': Box(-inf, inf, (25,), float64))
+Action space: Box(-1.0, 1.0, (4,), float32)
+Using cpu device
+Wrapping the env with a `Monitor` wrapper
+Wrapping the env in a DummyVecEnv.
+
+Starting PPO training for 50,000 timesteps...
+Checkpoints will be saved every 10,000 steps to ./checkpoints
+Press Ctrl+C to stop training early
+Logging to ./logs/ppo_fetch_20260420_233756_1
+TensorBoard extended logging started at ./logs/ppo_fetch_20260420_233756_1
+Training:   2%|▉                                             | 996/50000 [00:30<19:41, 41.47steps/s]
+TensorBoard stopped
+[1;34mswanlab[0m[1;39m:[0m 🏠 View project at [4;34mhttps://swanlab.cn/@example_198/fetch-arm-rl[0m
+[1;34mswanlab[0m[1;39m:[0m 🚀 View run at [4;34mhttps://swanlab.cn/@example_198/fetch-arm-rl/runs/cb4qfwbayt7altusv3wio[0m

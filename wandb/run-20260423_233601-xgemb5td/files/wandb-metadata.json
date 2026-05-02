@@ -1,0 +1,16 @@
+{
+  "os": "Linux-6.6.87.2-microsoft-standard-WSL2-x86_64-with-glibc2.35",
+  "python": "CPython 3.10.12",
+  "startedAt": "2026-04-24T06:36:01.920487Z",
+  "program": "/root/zh_wsl_code/blank/linux_mujoco_arm_rl/train.py",
+  "codePath": "linux_mujoco_arm_rl/train.py",
+  "codePathLocal": "train.py",
+  "git": {
+    "commit": "192a715c1e49ae79674da15249e9e046705e03d3"
+  },
+  "email": "example_1984@163.com",
+  "root": "/root/zh_wsl_code/blank/linux_mujoco_arm_rl",
+  "host": "DESKTOP-MH8VG0T",
+  "executable": "/usr/bin/python",
+  "writerId": "ik9cr2oh9z0ayxbxc7tegeqmui8310tx"
+}

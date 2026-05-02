@@ -1,0 +1,74 @@
+✅ TensorBoard started at http://localhost:6006
+✅ W&B dashboard: https://wandb.ai/example_1984-ni/fetch-arm-rl/runs/xgemb5td
+🚀 无头模式：训练速度更快
+Environment: FetchPickAndPlace-v4
+Observation space: Dict('achieved_goal': Box(-inf, inf, (3,), float64), 'desired_goal': Box(-inf, inf, (3,), float64), 'observation': Box(-inf, inf, (25,), float64))
+Action space: Box(-1.0, 1.0, (4,), float32)
+Using cpu device
+Wrapping the env with a `Monitor` wrapper
+Wrapping the env in a DummyVecEnv.
+
+Starting PPO training for 50,000 timesteps...
+Checkpoints will be saved every 10,000 steps to ./checkpoints
+Press Ctrl+C to stop training early
+Logging to ./logs/ppo_fetch_20260423_233555_1
+TensorBoard extended logging started at ./logs/ppo_fetch_20260423_233555_1
+                                                                                                    
+---------------------------------
+| rollout/           |          |
+|    ep_len_mean     | 50       |
+|    ep_rew_mean     | -48.8    |
+|    success_rate    | 0.025    |
+| time/              |          |
+|    fps             | 400      |
+|    iterations      | 1        |
+|    time_elapsed    | 5        |
+|    total_timesteps | 2048     |
+---------------------------------
+-----------------------------------------
+| rollout/                |             |
+|    ep_len_mean          | 50          |
+|    ep_rew_mean          | -48.8       |
+|    success_rate         | 0.0247      |
+| time/                   |             |
+|    fps                  | 343         |
+|    iterations           | 2           |
+|    time_elapsed         | 11          |
+|    total_timesteps      | 4096        |
+| train/                  |             |
+|    approx_kl            | 0.004778127 |
+|    clip_fraction        | 0.0329      |
+|    clip_range           | 0.2         |
+|    entropy_loss         | -5.66       |
+|    explained_variance   | 0.00137     |
+|    learning_rate        | 0.0003      |
+|    loss                 | 10.5        |
+|    n_updates            | 10          |
+|    policy_gradient_loss | -0.00103    |
+|    std                  | 0.992       |
+|    value_loss           | 49.5        |
+-----------------------------------------
+-----------------------------------------
+| rollout/                |             |
+|    ep_len_mean          | 50          |
+|    ep_rew_mean          | -49         |
+|    success_rate         | 0.02        |
+| time/                   |             |
+|    fps                  | 341         |
+|    iterations           | 3           |
+|    time_elapsed         | 17          |
+|    total_timesteps      | 6144        |
+| train/                  |             |
+|    approx_kl            | 0.004134991 |
+|    clip_fraction        | 0.00889     |
+|    clip_range           | 0.2         |
+|    entropy_loss         | -5.64       |
+|    explained_variance   | 0.0106      |
+|    learning_rate        | 0.0003      |
+|    loss                 | 13.3        |
+|    n_updates            | 20          |
+|    policy_gradient_loss | -0.00179    |
+|    std                  | 0.992       |
+|    value_loss           | 66.1        |
+-----------------------------------------
+TensorBoard stopped

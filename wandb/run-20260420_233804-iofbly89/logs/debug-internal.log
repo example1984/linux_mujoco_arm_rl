@@ -1,0 +1,29 @@
+{"time":"2026-04-20T23:38:04.696497731-07:00","level":"INFO","msg":"wandb-core"}
+{"time":"2026-04-20T23:38:04.701140131-07:00","level":"INFO","msg":"stream: starting","core version":"0.25.1"}
+{"time":"2026-04-20T23:38:06.92213148-07:00","level":"INFO","msg":"stream: created new stream","id":"iofbly89"}
+{"time":"2026-04-20T23:38:06.92236198-07:00","level":"INFO","msg":"stream: started"}
+{"time":"2026-04-20T23:38:06.92242078-07:00","level":"INFO","msg":"sender: started"}
+{"time":"2026-04-20T23:38:06.92242818-07:00","level":"INFO","msg":"handler: started"}
+{"time":"2026-04-20T23:38:06.92244568-07:00","level":"INFO","msg":"writer: started","stream_id":"iofbly89"}
+{"time":"2026-04-20T23:38:07.860665186-07:00","level":"INFO","msg":"filestream: sending request","total_files":1,"console_offset":0,"console_lines":1}
+{"time":"2026-04-20T23:38:10.771607109-07:00","level":"INFO","msg":"filestream: request sent","status":"200 OK"}
+{"time":"2026-04-20T23:38:13.277168463-07:00","level":"INFO","msg":"tensorboard: tracking new log directory","rootDir":{},"logDir":"LocalOrCloudPath(LocalPath=\"/root/zh_wsl_code/blank/linux_mujoco_arm_rl/logs/ppo_fetch_20260420_233756_1\")","namespace":""}
+{"time":"2026-04-20T23:38:13.277415463-07:00","level":"INFO","msg":"tensorboard: tracking new log directory","rootDir":{},"logDir":"LocalOrCloudPath(LocalPath=\"/root/zh_wsl_code/blank/linux_mujoco_arm_rl/logs/ppo_fetch_20260420_233756_1\")","namespace":""}
+{"time":"2026-04-20T23:38:13.299761764-07:00","level":"INFO","msg":"tensorboard: saving file","fileLocation":"/root/zh_wsl_code/blank/linux_mujoco_arm_rl/logs/ppo_fetch_20260420_233756_1/events.out.tfevents.1776753493.DESKTOP-MH8VG0T.41067.0","runPath":"events.out.tfevents.1776753493.DESKTOP-MH8VG0T.41067.0"}
+{"time":"2026-04-20T23:38:13.278808963-07:00","level":"INFO","msg":"tensorboard: saving file","fileLocation":"/root/zh_wsl_code/blank/linux_mujoco_arm_rl/logs/ppo_fetch_20260420_233756_1/events.out.tfevents.1776753493.DESKTOP-MH8VG0T.41067.0","runPath":"events.out.tfevents.1776753493.DESKTOP-MH8VG0T.41067.0"}
+{"time":"2026-04-20T23:38:13.305898764-07:00","level":"ERROR","msg":"tensorboard: error creating symlink","target":"/root/zh_wsl_code/blank/linux_mujoco_arm_rl/logs/ppo_fetch_20260420_233756_1/events.out.tfevents.1776753493.DESKTOP-MH8VG0T.41067.0","symlink":"/root/zh_wsl_code/blank/linux_mujoco_arm_rl/wandb/run-20260420_233804-iofbly89/files/events.out.tfevents.1776753493.DESKTOP-MH8VG0T.41067.0","error":"symlink /root/zh_wsl_code/blank/linux_mujoco_arm_rl/logs/ppo_fetch_20260420_233756_1/events.out.tfevents.1776753493.DESKTOP-MH8VG0T.41067.0 /root/zh_wsl_code/blank/linux_mujoco_arm_rl/wandb/run-20260420_233804-iofbly89/files/events.out.tfevents.1776753493.DESKTOP-MH8VG0T.41067.0: file exists"}
+{"time":"2026-04-20T23:38:13.310958864-07:00","level":"INFO","msg":"tensorboard: saving file","fileLocation":"/root/zh_wsl_code/blank/linux_mujoco_arm_rl/logs/ppo_fetch_20260420_233756_1/events.out.tfevents.1776753493.DESKTOP-MH8VG0T.41067.1","runPath":"events.out.tfevents.1776753493.DESKTOP-MH8VG0T.41067.1"}
+{"time":"2026-04-20T23:38:13.332999264-07:00","level":"INFO","msg":"tensorboard: saving file","fileLocation":"/root/zh_wsl_code/blank/linux_mujoco_arm_rl/logs/ppo_fetch_20260420_233756_1/events.out.tfevents.1776753493.DESKTOP-MH8VG0T.41067.1","runPath":"events.out.tfevents.1776753493.DESKTOP-MH8VG0T.41067.1"}
+{"time":"2026-04-20T23:38:13.333205464-07:00","level":"ERROR","msg":"tensorboard: error creating symlink","target":"/root/zh_wsl_code/blank/linux_mujoco_arm_rl/logs/ppo_fetch_20260420_233756_1/events.out.tfevents.1776753493.DESKTOP-MH8VG0T.41067.1","symlink":"/root/zh_wsl_code/blank/linux_mujoco_arm_rl/wandb/run-20260420_233804-iofbly89/files/events.out.tfevents.1776753493.DESKTOP-MH8VG0T.41067.1","error":"symlink /root/zh_wsl_code/blank/linux_mujoco_arm_rl/logs/ppo_fetch_20260420_233756_1/events.out.tfevents.1776753493.DESKTOP-MH8VG0T.41067.1 /root/zh_wsl_code/blank/linux_mujoco_arm_rl/wandb/run-20260420_233804-iofbly89/files/events.out.tfevents.1776753493.DESKTOP-MH8VG0T.41067.1: file exists"}
+{"time":"2026-04-20T23:38:22.861682036-07:00","level":"INFO","msg":"filestream: sending request","total_files":4,"history_offset":0,"history_lines":9,"events_offset":0,"events_lines":1,"console_offset":1,"console_lines":16,"uploaded_len":2}
+{"time":"2026-04-20T23:38:23.800028848-07:00","level":"INFO","msg":"filestream: request sent","status":"200 OK"}
+{"time":"2026-04-20T23:38:37.861162448-07:00","level":"INFO","msg":"filestream: sending request","total_files":4,"history_offset":9,"history_lines":13,"events_offset":1,"events_lines":1,"console_offset":16,"console_lines":1}
+{"time":"2026-04-20T23:38:38.409972352-07:00","level":"INFO","msg":"filestream: request sent","status":"200 OK"}
+{"time":"2026-04-20T23:38:50.712581872-07:00","level":"INFO","msg":"fileTransfer: Close: file transfer manager closed"}
+{"time":"2026-04-20T23:38:50.713065272-07:00","level":"INFO","msg":"filestream: sending request","total_files":3,"history_offset":22,"history_lines":10,"console_offset":16,"console_lines":4,"uploaded_len":5,"complete":true,"exit_code":0}
+{"time":"2026-04-20T23:38:52.828942903-07:00","level":"INFO","msg":"filestream: request sent","status":"200 OK"}
+{"time":"2026-04-20T23:38:52.831067103-07:00","level":"INFO","msg":"handler: operation stats","stats":{}}
+{"time":"2026-04-20T23:38:52.835891403-07:00","level":"INFO","msg":"stream: closing"}
+{"time":"2026-04-20T23:38:52.835968403-07:00","level":"INFO","msg":"handler: closed"}
+{"time":"2026-04-20T23:38:52.836045203-07:00","level":"INFO","msg":"sender: closed"}
+{"time":"2026-04-20T23:38:52.836055403-07:00","level":"INFO","msg":"stream: closed"}
